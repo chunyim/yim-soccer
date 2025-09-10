@@ -1,0 +1,231 @@
+/* Reset and body */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #004080; /* Toronto dark blue */
+  padding: 0.75rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.nav-left a:hover,
+.nav-left a:focus {
+  text-decoration: underline;
+}
+
+.logo img {
+  height: 40px;
+  margin-right: 15px;
+  vertical-align: middle;
+}
+
+/* Search form */
+.nav-right .search-form {
+  display: flex;
+  align-items: center;
+}
+
+.search-form input[type="text"] {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  margin-right: 8px;
+}
+
+.search-form button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #ffcc00; /* Gold accent */
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background-color: #e6b800;
+}
+
+/* Header / Hero Section */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #e6f0fa;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+/* Sections */
+section {
+  padding: 2rem 1.5rem;
+  max-width: 900px;
+  margin: 1rem auto;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #003f74;
+}
+
+/* Programs list */
+section ul {
+  list-style: disc inside;
+  padding-left: 0;
+}
+
+section li {
+  margin-bottom: 0.5rem;
+}
+
+/* Schedule table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #004080;
+  color: white;
+}
+
+/* Contact form */
+form label {
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background-color: #005aa7;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #004173;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-left, .nav-right {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+  }
+
+  .nav-left a {
+    margin-left: 10px;
+    font-size: 0.9rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  table, th, td {
+    font-size: 0.85rem;
+  }
+}
+
+#review form label {
+  font-weight: bold;
+}
+
+#review form input,
+#review form textarea,
+#review form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#review form button {
+  background-color: #005aa7;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#review form button:hover {
+  background-color: #004173;
+}
+
+
